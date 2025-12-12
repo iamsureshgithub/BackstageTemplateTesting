@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: BackstageTemplateTesting
+  description: A sample Test Service with BackstageTemplateTesting
+  annotations:
+    github.com/project-slug: iamsureshgithub/BackstageTemplateTesting
+spec:
+  type: service
+  lifecycle: experimental
+  owner: development
